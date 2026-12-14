@@ -1,0 +1,5 @@
+# wellmanifest.registry/toon@1 projection=NETSCAN_ROUTES_V1 schema=wellmanifest.registry/connectors/v1
+entries[3]{id,uri,source_kind,effects}:
+  netscan://host/doctor/query/report,netscan://host/doctor/query/report,connector,read
+  netscan://host/host/query/probe,netscan://host/host/query/probe,connector,read
+  netscan://host/lan/query/nodes,netscan://host/lan/query/nodes,connector,read

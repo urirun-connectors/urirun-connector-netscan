@@ -1,0 +1,50 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:eb17ea960b6bd12a6fe2f7e3fdb422669acd85e26d15b94ffaec803155dcedb1",
+      "effects": [
+        "read"
+      ],
+      "id": "netscan://host/doctor/query/report",
+      "scheme": "netscan",
+      "source_id": "NETSCAN_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_netscan/connector.manifest.json",
+      "uri": "netscan://host/doctor/query/report"
+    },
+    {
+      "content_sha256": "sha256:eb17ea960b6bd12a6fe2f7e3fdb422669acd85e26d15b94ffaec803155dcedb1",
+      "effects": [
+        "read"
+      ],
+      "id": "netscan://host/host/query/probe",
+      "scheme": "netscan",
+      "source_id": "NETSCAN_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_netscan/connector.manifest.json",
+      "uri": "netscan://host/host/query/probe"
+    },
+    {
+      "content_sha256": "sha256:eb17ea960b6bd12a6fe2f7e3fdb422669acd85e26d15b94ffaec803155dcedb1",
+      "effects": [
+        "read"
+      ],
+      "id": "netscan://host/lan/query/nodes",
+      "scheme": "netscan",
+      "source_id": "NETSCAN_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_netscan/connector.manifest.json",
+      "uri": "netscan://host/lan/query/nodes"
+    }
+  ],
+  "entry_count": 3,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "NETSCAN_ROUTES_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "urirun_connector_netscan/connector.registry.policy",
+  "spec_sha256": "sha256:e5cb077cf5567bb8df4440e768c181ab806a111bd7229ace5492e6103843d1fa",
+  "target_schema": "wellmanifest.registry/connectors/v1",
+  "ttl": null
+}

@@ -1,0 +1,23 @@
+{
+  "artifactSha256": "sha256:4e9e27ede72b83d0ca6b4c980eb6f4d9feee6aca458ca1387a013f1d7791884e",
+  "entryCount": 3,
+  "extraArtifacts": [
+    {
+      "artifactSha256": "sha256:26819418d73c4624f65771725298496b923aa61b802d97159df74af1565e3d62",
+      "format": "toon@1",
+      "path": "urirun_connector_netscan/generated/netscan-routes.toon"
+    }
+  ],
+  "generator": {
+    "name": "wellmanifest-registry",
+    "version": "0.1.0"
+  },
+  "projectionId": "NETSCAN_ROUTES_V1",
+  "schema": "wellmanifest.registry/sidecar/v1",
+  "semanticSha256": "sha256:5db22f16d7f4af02aaad5840f06774928c3382421026432a093d47f171ae76d1",
+  "source": "urirun_connector_netscan/connector.registry.policy",
+  "specSha256": "sha256:e5cb077cf5567bb8df4440e768c181ab806a111bd7229ace5492e6103843d1fa",
+  "target": "urirun_connector_netscan/generated/netscan-routes.projection.json",
+  "targetFormat": "repo-json@1",
+  "targetSchema": "wellmanifest.registry/connectors/v1"
+}
